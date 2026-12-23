@@ -1,0 +1,9 @@
+{
+  "upstream": "37fb83c61d16e5a1a88354eb96d0caf526748ffd92364ac22ffad09316bb337c",
+  "prepared": "b8a510ddc82c38dc90f912ef64d5a5861e6d7d786ba8f0f828b1becfbee9b36b",
+  "unchangedFiles": 689,
+  "excluded": [
+    "easytier-contrib/easytier-uptime/.env",
+    "easytier-gui/src-tauri/gen/android/app/upload-keystore.jks"
+  ]
+}
