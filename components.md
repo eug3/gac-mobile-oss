@@ -4,7 +4,7 @@
 
 | 组件 | 版本或来源 | 许可文件 |
 | --- | --- | --- |
-| EasyTier | 2.6.4 | [LGPL v3](licenses/EasyTier-LICENSE) |
+| EasyTier | 2.7.2 | [LGPL v3](licenses/EasyTier-LICENSE) |
 | Expo 与模块 | SDK 58 | [Expo](licenses/native/expo-LICENSE) |
 | React Native 与 ReactNativeDependencies | 0.88.2 | [React Native](licenses/native/react-native-LICENSE) |
 | Hermes | 260318099.0.5 | [Hermes](licenses/native/hermes-LICENSE) |
