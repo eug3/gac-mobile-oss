@@ -10,16 +10,16 @@
 
 ### 编译与验证
 
-请使用带 iPhoneOS SDK 的 Xcode、Python 3.9 或更高版本、Rust stable、protoc 和 Rust 的 aarch64-apple-ios 目标。构建时使用 Rust 1.100.0 与 protoc 37.0。以下示例用于 2.0.1（51），其他版本请切换到对应标签。
+请使用带 iPhoneOS SDK 的 Xcode、Python 3.9 或更高版本、Rust stable、protoc 和 Rust 的 aarch64-apple-ios 目标。构建时使用 Rust 1.100.0 与 protoc 37.0。以下示例用于 2.0.1（52），其他版本请切换到对应标签。
 
 ```sh
-python3 relink.py GAC-ios-2.0.1-51.zip OSS-ios-2.0.1-51.zip --out inputs
+python3 relink.py GAC-ios-2.0.1-52.zip OSS-ios-2.0.1-52.zip --out inputs
 tar -xzf inputs/components/source/EasyTier-*.tar.gz
 export EASYTIER_SOURCE="$PWD/EasyTier-2d5d1c9ee8538dbed4e3111f4f19e73a279a7d3c"
 export CARGO_TARGET_DIR="$PWD/build"
 # 可按需要编辑本地 EasyTier 源文件，保留兼容接口。
 bash rebuild-library.sh "$EASYTIER_SOURCE"
-python3 relink.py GAC-ios-2.0.1-51.zip OSS-ios-2.0.1-51.zip \
+python3 relink.py GAC-ios-2.0.1-52.zip OSS-ios-2.0.1-52.zip \
   --lib "$CARGO_TARGET_DIR/aarch64-apple-ios/release/libeasytier_ffi.a" --out rebuilt
 xcrun vtool -show-build rebuilt/"GAC.app"/GAC
 ```
