@@ -99,6 +99,8 @@
   "-framework",
   "MobileCoreServices",
   "-framework",
+  "Network",
+  "-framework",
   "QuartzCore",
   "-framework",
   "React",
